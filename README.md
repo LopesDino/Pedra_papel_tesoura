@@ -42,5 +42,5 @@ Não precisa de instalar nada.
 
 ## Autor
 
-Feito por **SEU NOME** como parte da minha jornada para me tornar programador.
+Feito por **Lopes Dino Augusto** como parte da minha jornada para me tornar programador.
 [GitHub](https://github.com/SEU-UTILIZADOR)
